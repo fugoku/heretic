@@ -13,7 +13,6 @@ wheels/
 /.ruff_cache/
 
 # Editors
-/.vscode/
 
 # Configuration files
 /config.toml
@@ -23,3 +22,4 @@ wheels/
 
 # Residual plots
 /plots/
+node_modules
